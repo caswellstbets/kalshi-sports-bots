@@ -1,11 +1,11 @@
 # New bots scorecard
 
-Updated Sat Nov 28 10:29 AM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
+Updated Sat Nov 28 11:27 AM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
 
 | Bot | Picks | Open | Won | Lost | Profit | Units | Return on settled stake | Avg closing-price edge |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Consensus | 35 | 13 | 6 | 16 | -$32.83 | -3.28 | -37.8% | -0.4c |
-| Full Scout | 9 | 1 | 2 | 6 | -$9.09 | -0.91 | -47.6% | -0.6c |
+| Consensus | 36 | 14 | 6 | 16 | -$32.83 | -3.28 | -37.8% | -0.4c |
+| Full Scout | 10 | 2 | 2 | 6 | -$9.09 | -0.91 | -47.6% | -0.6c |
 | Situational | 11 | 2 | 2 | 7 | -$11.04 | -1.10 | -55.1% | -0.8c |
 | Line Movement | 22 | 2 | 8 | 12 | +$12.25 | +1.22 | +9.8% | -1.0c |
 
@@ -17,6 +17,7 @@ Profit over a few dozen picks is mostly luck. The fairer early test is the closi
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **MID** | Baylor at Houston | Sat 8:30 PM | College football | Under 54.5 | 45c | 0.47u | +5.6 | open |  |
 | **MID** | Incarnate Word at Montana | Sat 7:00 PM | College football | Incarnate Word to win | 30c | 0.47u | +5.5 | open |  |
+| **MID** | Indiana at Chicago | Sat 7:00 PM | NBA | Chicago -3.5 | 46c | 0.48u | +3.4 | open |  |
 | **MID** | Purdue at Indiana | Sat 6:00 PM | College football | Purdue +21.5 | 45c | 0.47u | +3.9 | open |  |
 | **MID** | Orlando at Washington | Sat 4:00 PM | NBA | Over 219.5 | 48c | 0.50u | +3.5 | open |  |
 | **MID** | Long Island University at Northern Arizona | Sat 3:00 PM | College football | Long Island University +24.5 | 50c | 0.47u | +4.1 | open |  |
@@ -55,6 +56,7 @@ Why each pick was made:
 
 - **MID: Baylor at Houston, Under 54.5.** total: 2 signals agree (stats, read). Mid: edge of 5.6 pts (3 to 6), fixed half unit.
 - **MID: Incarnate Word at Montana, Incarnate Word to win.** 3 signals agree (stats, book, read). Mid: edge of 5.5 pts (3 to 6), fixed half unit.
+- **MID: Indiana at Chicago, Chicago -3.5.** 4 signals agree (stats, move, spots, read). Mid: edge of 3.4 pts (3 to 6), fixed half unit.
 - **MID: Purdue at Indiana, Purdue +21.5.** 4 signals agree (stats, book, spots, read). Mid: edge of 3.9 pts (3 to 6), fixed half unit.
 - **MID: Orlando at Washington, Over 219.5.** total: 2 signals agree (stats, read). Mid: edge of 3.5 pts (3 to 6), fixed half unit.
 - **MID: Long Island University at Northern Arizona, Long Island University +24.5.** 3 signals agree (stats, book, read), 1 against (move). Mid: edge of 4.1 pts (3 to 6), fixed half unit.
@@ -82,12 +84,12 @@ Why each pick was made:
 - **MID: Memphis at Charlotte, Memphis -3.5.** 3 signals agree (stats, move, read). Mid: edge of 3.9 pts (3 to 6), fixed half unit.
 - **MID: Denver at Chicago, Chicago +8.5.** 3 signals agree (stats, book, read), 1 against (move). Mid: edge of 3.9 pts (3 to 6), fixed half unit.
 - **MID: Orlando at Washington, Over 221.5.** total: 2 signals agree (stats, read). Mid: edge of 3.6 pts (3 to 6), fixed half unit.
-- **MID: Dallas at Utah, Under 224.5.** 4 signals agree (stats, move, spots, read) total: 3 signals agree (stats, spots, read). Mid: edge of 5.5 pts (3 to 6), fixed half unit.
 
 ## Full Scout
 
 | Confidence | Game | Start (CT) | Sport | Pick | Price | Size | Edge | Result | Profit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **LOW** | Dayton at Tennessee Tech | Sat 1:00 PM | College football | Over 51.5 | 51c | 0.21u | +1.7 | open |  |
 | **LOW** | Notre Dame at Syracuse | Sat 11:00 AM | College football | Syracuse +24.5 | 48c | 0.25u | +1.2 | open |  |
 | **LOW** | Golden State at Portland | Fri 8:30 PM | NBA | Over 217.5 | 48c | 0.25u | +1.8 | lost | -$2.49 |
 | **LOW** | Dallas at Phoenix | Fri 8:00 PM | NBA | Dallas +3.5 | 48c | 0.25u | +1.7 | won | +$2.51 |
@@ -100,6 +102,7 @@ Why each pick was made:
 
 Why each pick was made:
 
+- **LOW: Dayton at Tennessee Tech, Over 51.5.** FCS game; stats far from market but no information to back that. Near the price.. Low: daily fill-in, edge of 1.7 pts (1 to 3), quarter unit.
 - **LOW: Notre Dame at Syracuse, Syracuse +24.5.** Notre Dame 10-1 far better; Syracuse 5-6 needs this for a bowl at home. 26.8 is a big number and stats are much lower; lean Syracuse.. Low: daily fill-in, edge of 1.2 pts (1 to 3), quarter unit.
 - **LOW: Golden State at Portland, Over 217.5.** Curry still out for Golden State explains the move toward Portland. Near the price.. Low: daily fill-in, edge of 1.8 pts (1 to 3), quarter unit.
 - **LOW: Dallas at Phoenix, Dallas +3.5.** Dallas without Lively; Phoenix without Mark Williams. At the price.. Low: daily fill-in, edge of 1.6 pts (1 to 3), quarter unit.
