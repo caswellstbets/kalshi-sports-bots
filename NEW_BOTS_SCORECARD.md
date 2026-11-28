@@ -1,13 +1,13 @@
 # New bots scorecard
 
-Updated Sat Nov 28 1:29 PM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
+Updated Sat Nov 28 2:27 PM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
 
 | Bot | Picks | Open | Won | Lost | Profit | Units | Return on settled stake | Avg closing-price edge |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Consensus | 36 | 14 | 6 | 16 | -$32.83 | -3.28 | -37.8% | -0.4c |
-| Full Scout | 11 | 3 | 2 | 6 | -$9.09 | -0.91 | -47.6% | -0.6c |
-| Situational | 11 | 2 | 2 | 7 | -$11.04 | -1.10 | -55.1% | -0.8c |
-| Line Movement | 22 | 2 | 8 | 12 | +$12.25 | +1.22 | +9.8% | -1.0c |
+| Consensus | 37 | 12 | 6 | 19 | -$44.87 | -4.49 | -45.4% | -0.4c |
+| Full Scout | 11 | 2 | 2 | 7 | -$11.58 | -1.16 | -53.7% | -0.6c |
+| Situational | 11 | 0 | 2 | 9 | -$15.97 | -1.60 | -64.0% | -0.8c |
+| Line Movement | 22 | 1 | 8 | 13 | +$9.96 | +1.00 | +7.8% | -0.9c |
 
 Profit over a few dozen picks is mostly luck. The fairer early test is the closing-price edge: whether Kalshi's price moved toward each pick before the game started.
 
@@ -18,6 +18,7 @@ Profit over a few dozen picks is mostly luck. The fairer early test is the closi
 | **MID** | Baylor at Houston | Sat 8:30 PM | College football | Under 54.5 | 45c | 0.47u | +5.6 | open |  |
 | **MID** | Incarnate Word at Montana | Sat 7:00 PM | College football | Incarnate Word to win | 30c | 0.47u | +5.5 | open |  |
 | **MID** | Indiana at Chicago | Sat 7:00 PM | NBA | Chicago -3.5 | 46c | 0.48u | +3.4 | open |  |
+| **MID** | Oklahoma City at Milwaukee | Sat 7:00 PM | NBA | Milwaukee +11.5 | 46c | 0.48u | +4.1 | open |  |
 | **MID** | Purdue at Indiana | Sat 6:00 PM | College football | Purdue +21.5 | 45c | 0.47u | +3.9 | open |  |
 | **MID** | Orlando at Washington | Sat 4:00 PM | NBA | Over 219.5 | 48c | 0.50u | +3.5 | open |  |
 | **MID** | Long Island University at Northern Arizona | Sat 3:00 PM | College football | Long Island University +24.5 | 50c | 0.47u | +4.1 | open |  |
@@ -25,10 +26,10 @@ Profit over a few dozen picks is mostly luck. The fairer early test is the closi
 | **MID** | SMU at Stanford | Sat 2:30 PM | College football | Stanford +6.5 | 46c | 0.48u | +3.1 | open |  |
 | **MID** | Penn State at Maryland | Sat 2:30 PM | College football | Over 48.5 | 47c | 0.49u | +3.6 | open |  |
 | **MID** | South Carolina at Clemson | Sat 2:00 PM | College football | Clemson +5.5 | 46c | 0.48u | +5.1 | open |  |
-| **MID** | Notre Dame at Syracuse | Sat 11:00 AM | College football | Syracuse +23.5 | 45c | 0.47u | +5.6 | open |  |
+| **MID** | Notre Dame at Syracuse | Sat 11:00 AM | College football | Syracuse +23.5 | 45c | 0.47u | +5.6 | lost | -$4.68 |
 | **MID** | Michigan at Ohio State | Sat 11:00 AM | College football | Over 38.5 | 44c | 0.46u | +6.0 | open |  |
-| **LOW** | Boston College at Miami | Sat 11:00 AM | College football | Boston College +23.5 | 47c | 0.24u | +1.3 | open |  |
-| **MID** | UConn at Wyoming | Sat 11:00 AM | College football | Over 47.5 | 43c | 0.49u | +4.2 | open |  |
+| **LOW** | Boston College at Miami | Sat 11:00 AM | College football | Boston College +23.5 | 47c | 0.24u | +1.3 | lost | -$2.44 |
+| **MID** | UConn at Wyoming | Sat 11:00 AM | College football | Over 47.5 | 43c | 0.49u | +4.2 | lost | -$4.92 |
 | **MID** | Denver at Utah | Fri 8:30 PM | NBA | Utah +8.5 | 44c | 0.46u | +3.4 | lost | -$4.58 |
 | **MID** | Golden State at Portland | Fri 8:30 PM | NBA | Over 219.5 | 44c | 0.46u | +5.1 | lost | -$4.58 |
 | **MID** | Memphis at Minnesota | Fri 7:30 PM | NBA | Over 221.5 | 47c | 0.49u | +3.5 | won | +$5.12 |
@@ -57,6 +58,7 @@ Why each pick was made:
 - **MID: Baylor at Houston, Under 54.5.** total: 2 signals agree (stats, read). Mid: edge of 5.6 pts (3 to 6), fixed half unit.
 - **MID: Incarnate Word at Montana, Incarnate Word to win.** 3 signals agree (stats, book, read). Mid: edge of 5.5 pts (3 to 6), fixed half unit.
 - **MID: Indiana at Chicago, Chicago -3.5.** 4 signals agree (stats, move, spots, read). Mid: edge of 3.4 pts (3 to 6), fixed half unit.
+- **MID: Oklahoma City at Milwaukee, Milwaukee +11.5.** 3 signals agree (stats, book, read), 1 against (spots). Mid: edge of 4.1 pts (3 to 6), fixed half unit.
 - **MID: Purdue at Indiana, Purdue +21.5.** 4 signals agree (stats, book, spots, read). Mid: edge of 3.9 pts (3 to 6), fixed half unit.
 - **MID: Orlando at Washington, Over 219.5.** total: 2 signals agree (stats, read). Mid: edge of 3.5 pts (3 to 6), fixed half unit.
 - **MID: Long Island University at Northern Arizona, Long Island University +24.5.** 3 signals agree (stats, book, read), 1 against (move). Mid: edge of 4.1 pts (3 to 6), fixed half unit.
@@ -83,7 +85,6 @@ Why each pick was made:
 - **MID: Oklahoma City at Indiana, Under 223.5.** total: 3 signals agree (stats, spots, read). Mid: edge of 5.5 pts (3 to 6), fixed half unit.
 - **MID: Memphis at Charlotte, Memphis -3.5.** 3 signals agree (stats, move, read). Mid: edge of 3.9 pts (3 to 6), fixed half unit.
 - **MID: Denver at Chicago, Chicago +8.5.** 3 signals agree (stats, book, read), 1 against (move). Mid: edge of 3.9 pts (3 to 6), fixed half unit.
-- **MID: Orlando at Washington, Over 221.5.** total: 2 signals agree (stats, read). Mid: edge of 3.6 pts (3 to 6), fixed half unit.
 
 ## Full Scout
 
@@ -91,7 +92,7 @@ Why each pick was made:
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **MID** | Indiana at Chicago | Sat 7:00 PM | NBA | Chicago -1.5 | 47c | 0.49u | +4.2 | open |  |
 | **LOW** | Dayton at Tennessee Tech | Sat 1:00 PM | College football | Over 51.5 | 51c | 0.21u | +1.7 | open |  |
-| **LOW** | Notre Dame at Syracuse | Sat 11:00 AM | College football | Syracuse +24.5 | 48c | 0.25u | +1.2 | open |  |
+| **LOW** | Notre Dame at Syracuse | Sat 11:00 AM | College football | Syracuse +24.5 | 48c | 0.25u | +1.2 | lost | -$2.49 |
 | **LOW** | Golden State at Portland | Fri 8:30 PM | NBA | Over 217.5 | 48c | 0.25u | +1.8 | lost | -$2.49 |
 | **LOW** | Dallas at Phoenix | Fri 8:00 PM | NBA | Dallas +3.5 | 48c | 0.25u | +1.7 | won | +$2.51 |
 | **LOW** | Cleveland at New York Knicks | Wed 6:30 PM | NBA | Cleveland +3.5 | 48c | 0.25u | +2.6 | lost | -$2.49 |
@@ -119,8 +120,8 @@ Why each pick was made:
 
 | Confidence | Game | Start (CT) | Sport | Pick | Price | Size | Edge | Result | Profit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **LOW** | Notre Dame at Syracuse | Sat 11:00 AM | College football | Syracuse +24.5 | 48c | 0.25u | +1.8 | open |  |
-| **LOW** | Boston College at Miami | Sat 11:00 AM | College football | Boston College +23.5 | 47c | 0.24u | +1.7 | open |  |
+| **LOW** | Notre Dame at Syracuse | Sat 11:00 AM | College football | Syracuse +24.5 | 48c | 0.25u | +1.8 | lost | -$2.49 |
+| **LOW** | Boston College at Miami | Sat 11:00 AM | College football | Boston College +23.5 | 47c | 0.24u | +1.7 | lost | -$2.44 |
 | **LOW** | Texas at Texas A&M | Fri 6:30 PM | College football | Texas A&M +10.5 | 49c | 0.20u | +1.9 | won | +$1.97 |
 | **LOW** | Mississippi State at Ole Miss | Fri 11:00 AM | College football | Mississippi State +16.5 | 48c | 0.25u | +1.7 | lost | -$2.49 |
 | **LOW** | TCU at Texas Tech | Thu 7:00 PM | College football | TCU +13.5 | 48c | 0.25u | +1.8 | lost | -$2.49 |
@@ -150,7 +151,7 @@ Why each pick was made:
 | Confidence | Game | Start (CT) | Sport | Pick | Price | Size | Edge | Result | Profit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **MID** | Indiana at Chicago | Sat 7:00 PM | NBA | Chicago -3.5 | 46c | 0.48u | +4.9 | open |  |
-| **LOW** | UConn at Wyoming | Sat 11:00 AM | College football | Wyoming +2.5 | 44c | 0.23u | +1.1 | open |  |
+| **LOW** | UConn at Wyoming | Sat 11:00 AM | College football | Wyoming +2.5 | 44c | 0.23u | +1.1 | lost | -$2.29 |
 | **MID** | Golden State at Portland | Fri 8:30 PM | NBA | Portland -10.5 | 47c | 0.49u | +4.9 | won | +$5.12 |
 | **MID** | Denver at Utah | Fri 8:30 PM | NBA | Denver -12.5 | 42c | 0.48u | +3.4 | won | +$6.19 |
 | **MID** | Atlanta at Boston | Fri 7:00 PM | NBA | Boston -9.5 | 46c | 0.48u | +5.5 | lost | -$4.78 |
