@@ -1,13 +1,13 @@
 # New bots scorecard
 
-Updated Fri Nov 27 9:26 PM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
+Updated Sat Nov 28 9:31 AM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
 
 | Bot | Picks | Open | Won | Lost | Profit | Units | Return on settled stake | Avg closing-price edge |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Consensus | 23 | 5 | 4 | 14 | -$34.11 | -3.41 | -50.1% | -0.4c |
-| Full Scout | 8 | 2 | 1 | 5 | -$9.11 | -0.91 | -64.6% | -0.3c |
-| Situational | 9 | 1 | 1 | 7 | -$13.01 | -1.30 | -72.2% | -0.9c |
-| Line Movement | 20 | 3 | 6 | 11 | +$5.72 | +0.57 | +5.2% | -0.7c |
+| Consensus | 29 | 7 | 6 | 16 | -$32.83 | -3.28 | -37.8% | -0.4c |
+| Full Scout | 9 | 1 | 2 | 6 | -$9.09 | -0.91 | -47.6% | -0.6c |
+| Situational | 11 | 2 | 2 | 7 | -$11.04 | -1.10 | -55.1% | -0.8c |
+| Line Movement | 22 | 2 | 8 | 12 | +$12.25 | +1.22 | +9.8% | -1.0c |
 
 Profit over a few dozen picks is mostly luck. The fairer early test is the closing-price edge: whether Kalshi's price moved toward each pick before the game started.
 
@@ -15,11 +15,17 @@ Profit over a few dozen picks is mostly luck. The fairer early test is the closi
 
 | Confidence | Game | Start (CT) | Sport | Pick | Price | Size | Edge | Result | Profit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **MID** | Purdue at Indiana | Sat 6:00 PM | College football | Purdue +21.5 | 45c | 0.47u | +3.9 | open |  |
+| **HIGH** | USC at UCLA | Sat 2:30 PM | College football | UCLA +3.5 | 46c | 1.67u | +7.1 | open |  |
+| **MID** | SMU at Stanford | Sat 2:30 PM | College football | Stanford +6.5 | 46c | 0.48u | +3.1 | open |  |
+| **MID** | South Carolina at Clemson | Sat 2:00 PM | College football | Clemson +5.5 | 46c | 0.48u | +5.1 | open |  |
 | **MID** | Notre Dame at Syracuse | Sat 11:00 AM | College football | Syracuse +23.5 | 45c | 0.47u | +5.6 | open |  |
-| **MID** | Denver at Utah | Fri 8:30 PM | NBA | Utah +8.5 | 44c | 0.46u | +3.4 | open |  |
-| **MID** | Golden State at Portland | Fri 8:30 PM | NBA | Over 219.5 | 44c | 0.46u | +5.1 | open |  |
-| **MID** | Memphis at Minnesota | Fri 7:30 PM | NBA | Over 221.5 | 47c | 0.49u | +3.5 | open |  |
-| **MID** | Atlanta at Boston | Fri 7:00 PM | NBA | Under 222.5 | 45c | 0.47u | +4.2 | open |  |
+| **MID** | Michigan at Ohio State | Sat 11:00 AM | College football | Over 38.5 | 44c | 0.46u | +6.0 | open |  |
+| **LOW** | Boston College at Miami | Sat 11:00 AM | College football | Boston College +23.5 | 47c | 0.24u | +1.3 | open |  |
+| **MID** | Denver at Utah | Fri 8:30 PM | NBA | Utah +8.5 | 44c | 0.46u | +3.4 | lost | -$4.58 |
+| **MID** | Golden State at Portland | Fri 8:30 PM | NBA | Over 219.5 | 44c | 0.46u | +5.1 | lost | -$4.58 |
+| **MID** | Memphis at Minnesota | Fri 7:30 PM | NBA | Over 221.5 | 47c | 0.49u | +3.5 | won | +$5.12 |
+| **MID** | Atlanta at Boston | Fri 7:00 PM | NBA | Under 222.5 | 45c | 0.47u | +4.2 | won | +$5.32 |
 | **LOW** | Mississippi State at Ole Miss | Fri 11:00 AM | College football | Mississippi State +16.5 | 48c | 0.25u | +1.3 | lost | -$2.49 |
 | **LOW** | TCU at Texas Tech | Thu 7:00 PM | College football | TCU +13.5 | 48c | 0.25u | +1.2 | lost | -$2.49 |
 | **LOW** | Sacramento at Golden State | Wed 9:00 PM | NBA | Sacramento +7.5 | 47c | 0.24u | +1.5 | lost | -$2.44 |
@@ -41,7 +47,13 @@ Profit over a few dozen picks is mostly luck. The fairer early test is the closi
 
 Why each pick was made:
 
+- **MID: Purdue at Indiana, Purdue +21.5.** 4 signals agree (stats, book, spots, read). Mid: edge of 3.9 pts (3 to 6), fixed half unit.
+- **HIGH: USC at UCLA, UCLA +3.5.** 4 signals agree (stats, move, spots, read). High: edge of 7.1 pts, 1/8 Kelly gives 1.70u (floor 1u, cap 2u).
+- **MID: SMU at Stanford, Stanford +6.5.** 3 signals agree (stats, book, move). Mid: edge of 3.1 pts (3 to 6), fixed half unit.
+- **MID: South Carolina at Clemson, Clemson +5.5.** 4 signals agree (stats, book, spots, read). Mid: edge of 5.1 pts (3 to 6), fixed half unit.
 - **MID: Notre Dame at Syracuse, Syracuse +23.5.** 4 signals agree (stats, book, spots, read). Mid: edge of 5.6 pts (3 to 6), fixed half unit.
+- **MID: Michigan at Ohio State, Over 38.5.** total: 2 signals agree (stats, read). Mid: edge of 6.0 pts (3 to 6), fixed half unit.
+- **LOW: Boston College at Miami, Boston College +23.5.** 4 signals agree (stats, book, move, spots). Low: daily fill-in, edge of 1.3 pts (1 to 3), quarter unit.
 - **MID: Denver at Utah, Utah +8.5.** 3 signals agree (stats, book, spots), 1 against (move). Mid: edge of 3.4 pts (3 to 6), fixed half unit.
 - **MID: Golden State at Portland, Over 219.5.** total: 2 signals agree (stats, read). Mid: edge of 5.1 pts (3 to 6), fixed half unit.
 - **MID: Memphis at Minnesota, Over 221.5.** total: 2 signals agree (stats, read). Mid: edge of 3.4 pts (3 to 6), fixed half unit.
@@ -69,8 +81,9 @@ Why each pick was made:
 
 | Confidence | Game | Start (CT) | Sport | Pick | Price | Size | Edge | Result | Profit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **LOW** | Golden State at Portland | Fri 8:30 PM | NBA | Over 217.5 | 48c | 0.25u | +1.8 | open |  |
-| **LOW** | Dallas at Phoenix | Fri 8:00 PM | NBA | Dallas +3.5 | 48c | 0.25u | +1.7 | open |  |
+| **LOW** | Notre Dame at Syracuse | Sat 11:00 AM | College football | Syracuse +24.5 | 48c | 0.25u | +1.2 | open |  |
+| **LOW** | Golden State at Portland | Fri 8:30 PM | NBA | Over 217.5 | 48c | 0.25u | +1.8 | lost | -$2.49 |
+| **LOW** | Dallas at Phoenix | Fri 8:00 PM | NBA | Dallas +3.5 | 48c | 0.25u | +1.7 | won | +$2.51 |
 | **LOW** | Cleveland at New York Knicks | Wed 6:30 PM | NBA | Cleveland +3.5 | 48c | 0.25u | +2.6 | lost | -$2.49 |
 | **LOW** | San Antonio at Sacramento | Mon 9:00 PM | NBA | Under 226.5 | 55c | 0.23u | +1.1 | lost | -$2.27 |
 | **LOW** | Oklahoma City at Indiana | Mon 6:30 PM | NBA | Under 225.5 | 48c | 0.25u | +1.6 | lost | -$2.49 |
@@ -80,6 +93,7 @@ Why each pick was made:
 
 Why each pick was made:
 
+- **LOW: Notre Dame at Syracuse, Syracuse +24.5.** Notre Dame 10-1 far better; Syracuse 5-6 needs this for a bowl at home. 26.8 is a big number and stats are much lower; lean Syracuse.. Low: daily fill-in, edge of 1.2 pts (1 to 3), quarter unit.
 - **LOW: Golden State at Portland, Over 217.5.** Curry still out for Golden State explains the move toward Portland. Near the price.. Low: daily fill-in, edge of 1.8 pts (1 to 3), quarter unit.
 - **LOW: Dallas at Phoenix, Dallas +3.5.** Dallas without Lively; Phoenix without Mark Williams. At the price.. Low: daily fill-in, edge of 1.6 pts (1 to 3), quarter unit.
 - **LOW: Cleveland at New York Knicks, Cleveland +3.5.** Brunson downgraded to questionable plus Anunoby, Clarkson, McBride out explains move toward Cleveland; Mobley out for Cleveland. Near the price.. Low: daily fill-in, edge of 2.6 pts (1 to 3), quarter unit.
@@ -93,7 +107,9 @@ Why each pick was made:
 
 | Confidence | Game | Start (CT) | Sport | Pick | Price | Size | Edge | Result | Profit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **LOW** | Texas at Texas A&M | Fri 6:30 PM | College football | Texas A&M +10.5 | 49c | 0.20u | +1.9 | open |  |
+| **LOW** | Notre Dame at Syracuse | Sat 11:00 AM | College football | Syracuse +24.5 | 48c | 0.25u | +1.8 | open |  |
+| **LOW** | Boston College at Miami | Sat 11:00 AM | College football | Boston College +23.5 | 47c | 0.24u | +1.7 | open |  |
+| **LOW** | Texas at Texas A&M | Fri 6:30 PM | College football | Texas A&M +10.5 | 49c | 0.20u | +1.9 | won | +$1.97 |
 | **LOW** | Mississippi State at Ole Miss | Fri 11:00 AM | College football | Mississippi State +16.5 | 48c | 0.25u | +1.7 | lost | -$2.49 |
 | **LOW** | TCU at Texas Tech | Thu 7:00 PM | College football | TCU +13.5 | 48c | 0.25u | +1.8 | lost | -$2.49 |
 | **LOW** | Miami (OH) at Western Michigan | Tue 6:00 PM | College football | Miami (OH) +3.5 | 46c | 0.24u | +1.8 | won | +$2.61 |
@@ -105,6 +121,8 @@ Why each pick was made:
 
 Why each pick was made:
 
+- **LOW: Notre Dame at Syracuse, Syracuse +24.5.** spots: bowl_push:home. Low: daily fill-in, edge of 1.8 pts (1 to 3), quarter unit.
+- **LOW: Boston College at Miami, Boston College +23.5.** spots: bowl_push:away. Low: daily fill-in, edge of 1.7 pts (1 to 3), quarter unit.
 - **LOW: Texas at Texas A&M, Texas A&M +10.5.** spots: rivalry_dog:home. Low: daily fill-in, edge of 1.9 pts (1 to 3), quarter unit.
 - **LOW: Mississippi State at Ole Miss, Mississippi State +16.5.** spots: bowl_push:away. Low: daily fill-in, edge of 1.7 pts (1 to 3), quarter unit.
 - **LOW: TCU at Texas Tech, TCU +13.5.** spots: bowl_push:away. Low: daily fill-in, edge of 1.8 pts (1 to 3), quarter unit.
@@ -119,9 +137,11 @@ Why each pick was made:
 
 | Confidence | Game | Start (CT) | Sport | Pick | Price | Size | Edge | Result | Profit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **MID** | Golden State at Portland | Fri 8:30 PM | NBA | Portland -10.5 | 47c | 0.49u | +4.9 | open |  |
-| **MID** | Denver at Utah | Fri 8:30 PM | NBA | Denver -12.5 | 42c | 0.48u | +3.4 | open |  |
-| **MID** | Atlanta at Boston | Fri 7:00 PM | NBA | Boston -9.5 | 46c | 0.48u | +5.5 | open |  |
+| **MID** | Indiana at Chicago | Sat 7:00 PM | NBA | Chicago -3.5 | 46c | 0.48u | +4.9 | open |  |
+| **LOW** | UConn at Wyoming | Sat 11:00 AM | College football | Wyoming +2.5 | 44c | 0.23u | +1.1 | open |  |
+| **MID** | Golden State at Portland | Fri 8:30 PM | NBA | Portland -10.5 | 47c | 0.49u | +4.9 | won | +$5.12 |
+| **MID** | Denver at Utah | Fri 8:30 PM | NBA | Denver -12.5 | 42c | 0.48u | +3.4 | won | +$6.19 |
+| **MID** | Atlanta at Boston | Fri 7:00 PM | NBA | Boston -9.5 | 46c | 0.48u | +5.5 | lost | -$4.78 |
 | **MID** | Philadelphia at Indiana | Fri 6:30 PM | NBA | Indiana +1.5 | 45c | 0.47u | +4.2 | lost | -$4.68 |
 | **MID** | Tulsa at UTSA | Fri 11:00 AM | College football | Tulsa -2.5 | 47c | 0.49u | +3.4 | lost | -$4.88 |
 | **LOW** | TCU at Texas Tech | Thu 7:00 PM | College football | TCU +13.5 | 48c | 0.25u | +2.1 | lost | -$2.49 |
@@ -142,6 +162,8 @@ Why each pick was made:
 
 Why each pick was made:
 
+- **MID: Indiana at Chicago, Chicago -3.5.** Kalshi moved 5.1 pts toward Chicago since opening, backed by stats. Mid: edge of 4.9 pts (3 to 6), fixed half unit.
+- **LOW: UConn at Wyoming, Wyoming +2.5.** Kalshi moved 3.8 pts toward UConn since opening with no stats, news or read behind it; fading part of it. Low: daily fill-in, edge of 1.1 pts (1 to 3), quarter unit.
 - **MID: Golden State at Portland, Portland -10.5.** Kalshi moved 5.3 pts toward Portland since opening, backed by known news. Mid: edge of 4.9 pts (3 to 6), fixed half unit.
 - **MID: Denver at Utah, Denver -12.5.** Kalshi moved 4.3 pts toward Denver since opening, backed by known news. Mid: edge of 3.4 pts (3 to 6), fixed half unit.
 - **MID: Atlanta at Boston, Boston -9.5.** Kalshi moved 5.8 pts toward Boston since opening, backed by known news. Mid: edge of 5.5 pts (3 to 6), fixed half unit.
