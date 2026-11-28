@@ -1,10 +1,10 @@
 # New bots scorecard
 
-Updated Sat Nov 28 9:31 AM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
+Updated Sat Nov 28 10:29 AM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
 
 | Bot | Picks | Open | Won | Lost | Profit | Units | Return on settled stake | Avg closing-price edge |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Consensus | 29 | 7 | 6 | 16 | -$32.83 | -3.28 | -37.8% | -0.4c |
+| Consensus | 35 | 13 | 6 | 16 | -$32.83 | -3.28 | -37.8% | -0.4c |
 | Full Scout | 9 | 1 | 2 | 6 | -$9.09 | -0.91 | -47.6% | -0.6c |
 | Situational | 11 | 2 | 2 | 7 | -$11.04 | -1.10 | -55.1% | -0.8c |
 | Line Movement | 22 | 2 | 8 | 12 | +$12.25 | +1.22 | +9.8% | -1.0c |
@@ -15,13 +15,19 @@ Profit over a few dozen picks is mostly luck. The fairer early test is the closi
 
 | Confidence | Game | Start (CT) | Sport | Pick | Price | Size | Edge | Result | Profit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **MID** | Baylor at Houston | Sat 8:30 PM | College football | Under 54.5 | 45c | 0.47u | +5.6 | open |  |
+| **MID** | Incarnate Word at Montana | Sat 7:00 PM | College football | Incarnate Word to win | 30c | 0.47u | +5.5 | open |  |
 | **MID** | Purdue at Indiana | Sat 6:00 PM | College football | Purdue +21.5 | 45c | 0.47u | +3.9 | open |  |
+| **MID** | Orlando at Washington | Sat 4:00 PM | NBA | Over 219.5 | 48c | 0.50u | +3.5 | open |  |
+| **MID** | Long Island University at Northern Arizona | Sat 3:00 PM | College football | Long Island University +24.5 | 50c | 0.47u | +4.1 | open |  |
 | **HIGH** | USC at UCLA | Sat 2:30 PM | College football | UCLA +3.5 | 46c | 1.67u | +7.1 | open |  |
 | **MID** | SMU at Stanford | Sat 2:30 PM | College football | Stanford +6.5 | 46c | 0.48u | +3.1 | open |  |
+| **MID** | Penn State at Maryland | Sat 2:30 PM | College football | Over 48.5 | 47c | 0.49u | +3.6 | open |  |
 | **MID** | South Carolina at Clemson | Sat 2:00 PM | College football | Clemson +5.5 | 46c | 0.48u | +5.1 | open |  |
 | **MID** | Notre Dame at Syracuse | Sat 11:00 AM | College football | Syracuse +23.5 | 45c | 0.47u | +5.6 | open |  |
 | **MID** | Michigan at Ohio State | Sat 11:00 AM | College football | Over 38.5 | 44c | 0.46u | +6.0 | open |  |
 | **LOW** | Boston College at Miami | Sat 11:00 AM | College football | Boston College +23.5 | 47c | 0.24u | +1.3 | open |  |
+| **MID** | UConn at Wyoming | Sat 11:00 AM | College football | Over 47.5 | 43c | 0.49u | +4.2 | open |  |
 | **MID** | Denver at Utah | Fri 8:30 PM | NBA | Utah +8.5 | 44c | 0.46u | +3.4 | lost | -$4.58 |
 | **MID** | Golden State at Portland | Fri 8:30 PM | NBA | Over 219.5 | 44c | 0.46u | +5.1 | lost | -$4.58 |
 | **MID** | Memphis at Minnesota | Fri 7:30 PM | NBA | Over 221.5 | 47c | 0.49u | +3.5 | won | +$5.12 |
@@ -47,13 +53,19 @@ Profit over a few dozen picks is mostly luck. The fairer early test is the closi
 
 Why each pick was made:
 
+- **MID: Baylor at Houston, Under 54.5.** total: 2 signals agree (stats, read). Mid: edge of 5.6 pts (3 to 6), fixed half unit.
+- **MID: Incarnate Word at Montana, Incarnate Word to win.** 3 signals agree (stats, book, read). Mid: edge of 5.5 pts (3 to 6), fixed half unit.
 - **MID: Purdue at Indiana, Purdue +21.5.** 4 signals agree (stats, book, spots, read). Mid: edge of 3.9 pts (3 to 6), fixed half unit.
+- **MID: Orlando at Washington, Over 219.5.** total: 2 signals agree (stats, read). Mid: edge of 3.5 pts (3 to 6), fixed half unit.
+- **MID: Long Island University at Northern Arizona, Long Island University +24.5.** 3 signals agree (stats, book, read), 1 against (move). Mid: edge of 4.1 pts (3 to 6), fixed half unit.
 - **HIGH: USC at UCLA, UCLA +3.5.** 4 signals agree (stats, move, spots, read). High: edge of 7.1 pts, 1/8 Kelly gives 1.70u (floor 1u, cap 2u).
 - **MID: SMU at Stanford, Stanford +6.5.** 3 signals agree (stats, book, move). Mid: edge of 3.1 pts (3 to 6), fixed half unit.
+- **MID: Penn State at Maryland, Over 48.5.** 3 signals agree (stats, book, read) total: 2 signals agree (stats, read). Mid: edge of 3.6 pts (3 to 6), fixed half unit.
 - **MID: South Carolina at Clemson, Clemson +5.5.** 4 signals agree (stats, book, spots, read). Mid: edge of 5.1 pts (3 to 6), fixed half unit.
 - **MID: Notre Dame at Syracuse, Syracuse +23.5.** 4 signals agree (stats, book, spots, read). Mid: edge of 5.6 pts (3 to 6), fixed half unit.
 - **MID: Michigan at Ohio State, Over 38.5.** total: 2 signals agree (stats, read). Mid: edge of 6.0 pts (3 to 6), fixed half unit.
 - **LOW: Boston College at Miami, Boston College +23.5.** 4 signals agree (stats, book, move, spots). Low: daily fill-in, edge of 1.3 pts (1 to 3), quarter unit.
+- **MID: UConn at Wyoming, Over 47.5.** total: 2 signals agree (stats, read). Mid: edge of 4.2 pts (3 to 6), fixed half unit.
 - **MID: Denver at Utah, Utah +8.5.** 3 signals agree (stats, book, spots), 1 against (move). Mid: edge of 3.4 pts (3 to 6), fixed half unit.
 - **MID: Golden State at Portland, Over 219.5.** total: 2 signals agree (stats, read). Mid: edge of 5.1 pts (3 to 6), fixed half unit.
 - **MID: Memphis at Minnesota, Over 221.5.** total: 2 signals agree (stats, read). Mid: edge of 3.4 pts (3 to 6), fixed half unit.
@@ -71,11 +83,6 @@ Why each pick was made:
 - **MID: Denver at Chicago, Chicago +8.5.** 3 signals agree (stats, book, read), 1 against (move). Mid: edge of 3.9 pts (3 to 6), fixed half unit.
 - **MID: Orlando at Washington, Over 221.5.** total: 2 signals agree (stats, read). Mid: edge of 3.6 pts (3 to 6), fixed half unit.
 - **MID: Dallas at Utah, Under 224.5.** 4 signals agree (stats, move, spots, read) total: 3 signals agree (stats, spots, read). Mid: edge of 5.5 pts (3 to 6), fixed half unit.
-- **MID: Oklahoma City at Miami, Over 228.5.** total: 2 signals agree (stats, read). Mid: edge of 4.5 pts (3 to 6), fixed half unit.
-- **LOW: Arizona at Kansas City, Arizona +14.5.** 3 signals agree (stats, book, read). Low: daily fill-in, edge of 2.8 pts (1 to 3), quarter unit.
-- **LOW: Miami at Buffalo, Miami +14.5.** 3 signals agree (stats, book, read), 1 against (spots). Low: daily fill-in, edge of 1.9 pts (1 to 3), quarter unit.
-- **MID: Utah State at Oregon State, Under 49.5.** total: 2 signals agree (stats, read). Mid: edge of 3.4 pts (3 to 6), fixed half unit.
-- **LOW: Georgia at South Carolina, Over 52.5.** 4 signals agree (stats, book, spots, read) total: 2 signals agree (stats, read). Low: daily fill-in, edge of 2.3 pts (1 to 3), quarter unit.
 
 ## Full Scout
 
