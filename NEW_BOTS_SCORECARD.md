@@ -1,11 +1,11 @@
 # New bots scorecard
 
-Updated Sat Nov 28 12:29 PM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
+Updated Sat Nov 28 1:29 PM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
 
 | Bot | Picks | Open | Won | Lost | Profit | Units | Return on settled stake | Avg closing-price edge |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Consensus | 36 | 14 | 6 | 16 | -$32.83 | -3.28 | -37.8% | -0.4c |
-| Full Scout | 10 | 2 | 2 | 6 | -$9.09 | -0.91 | -47.6% | -0.6c |
+| Full Scout | 11 | 3 | 2 | 6 | -$9.09 | -0.91 | -47.6% | -0.6c |
 | Situational | 11 | 2 | 2 | 7 | -$11.04 | -1.10 | -55.1% | -0.8c |
 | Line Movement | 22 | 2 | 8 | 12 | +$12.25 | +1.22 | +9.8% | -1.0c |
 
@@ -89,6 +89,7 @@ Why each pick was made:
 
 | Confidence | Game | Start (CT) | Sport | Pick | Price | Size | Edge | Result | Profit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **MID** | Indiana at Chicago | Sat 7:00 PM | NBA | Chicago -1.5 | 47c | 0.49u | +4.2 | open |  |
 | **LOW** | Dayton at Tennessee Tech | Sat 1:00 PM | College football | Over 51.5 | 51c | 0.21u | +1.7 | open |  |
 | **LOW** | Notre Dame at Syracuse | Sat 11:00 AM | College football | Syracuse +24.5 | 48c | 0.25u | +1.2 | open |  |
 | **LOW** | Golden State at Portland | Fri 8:30 PM | NBA | Over 217.5 | 48c | 0.25u | +1.8 | lost | -$2.49 |
@@ -102,6 +103,7 @@ Why each pick was made:
 
 Why each pick was made:
 
+- **MID: Indiana at Chicago, Chicago -1.5.** Indiana on a back-to-back without Haliburton and McConnell explains the move toward Chicago. Near the price.. Mid: edge of 4.2 pts (3 to 6), fixed half unit.
 - **LOW: Dayton at Tennessee Tech, Over 51.5.** FCS game; stats far from market but no information to back that. Near the price.. Low: daily fill-in, edge of 1.7 pts (1 to 3), quarter unit.
 - **LOW: Notre Dame at Syracuse, Syracuse +24.5.** Notre Dame 10-1 far better; Syracuse 5-6 needs this for a bowl at home. 26.8 is a big number and stats are much lower; lean Syracuse.. Low: daily fill-in, edge of 1.2 pts (1 to 3), quarter unit.
 - **LOW: Golden State at Portland, Over 217.5.** Curry still out for Golden State explains the move toward Portland. Near the price.. Low: daily fill-in, edge of 1.8 pts (1 to 3), quarter unit.
