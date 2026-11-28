@@ -1,11 +1,11 @@
 # New bots scorecard
 
-Updated Sat Nov 28 3:26 PM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
+Updated Sat Nov 28 4:25 PM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
 
 | Bot | Picks | Open | Won | Lost | Profit | Units | Return on settled stake | Avg closing-price edge |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Consensus | 37 | 11 | 7 | 19 | -$39.45 | -3.95 | -38.1% | -0.4c |
-| Full Scout | 12 | 3 | 2 | 7 | -$11.58 | -1.16 | -53.7% | -0.6c |
+| Full Scout | 12 | 2 | 2 | 8 | -$13.69 | -1.37 | -57.8% | -0.7c |
 | Situational | 11 | 0 | 2 | 9 | -$15.97 | -1.60 | -64.0% | -0.8c |
 | Line Movement | 22 | 1 | 8 | 13 | +$9.96 | +1.00 | +7.8% | -0.9c |
 
@@ -92,7 +92,7 @@ Why each pick was made:
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **MID** | Indiana at Chicago | Sat 7:00 PM | NBA | Chicago -1.5 | 47c | 0.49u | +4.2 | open |  |
 | **MID** | Oklahoma City at Milwaukee | Sat 7:00 PM | NBA | Over 226.5 | 42c | 0.48u | +3.1 | open |  |
-| **LOW** | Dayton at Tennessee Tech | Sat 1:00 PM | College football | Over 51.5 | 51c | 0.21u | +1.7 | open |  |
+| **LOW** | Dayton at Tennessee Tech | Sat 1:00 PM | College football | Over 51.5 | 51c | 0.21u | +1.7 | lost | -$2.11 |
 | **LOW** | Notre Dame at Syracuse | Sat 11:00 AM | College football | Syracuse +24.5 | 48c | 0.25u | +1.2 | lost | -$2.49 |
 | **LOW** | Golden State at Portland | Fri 8:30 PM | NBA | Over 217.5 | 48c | 0.25u | +1.8 | lost | -$2.49 |
 | **LOW** | Dallas at Phoenix | Fri 8:00 PM | NBA | Dallas +3.5 | 48c | 0.25u | +1.7 | won | +$2.51 |
