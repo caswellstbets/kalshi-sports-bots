@@ -1,8 +1,8 @@
 # Kalshi sports paper-trading scorecard
 
-Updated Sat Nov 28 7:09 PM CT. Paper trading only: no real orders are placed and no real money is at risk. Each bot starts with a $1,000 paper bankroll and 1 unit is $10.
+Updated Sat Nov 28 8:11 PM CT. Paper trading only: no real orders are placed and no real money is at risk. Each bot starts with a $1,000 paper bankroll and 1 unit is $10.
 
-Test started Fri Nov 13 11:19 PM CT. v2 rules started Sat Nov 14. Bot runs so far: 788 (each bot counts separately).
+Test started Fri Nov 13 11:19 PM CT. v2 rules started Sat Nov 14. Bot runs so far: 791 (each bot counts separately).
 
 **v2 picks**
 
@@ -28,7 +28,7 @@ How to read this: profit over a handful of bets is mostly luck. The fairer tests
 
 ## NBA
 
-Too early to say: 1 settled picks and 79 graded games. The rules call for 60 graded AI-forecast games before any conclusion.
+Too early to say: 1 settled picks and 80 graded games. The rules call for 60 graded AI-forecast games before any conclusion.
 
 **v2 picks** (blind AI forecast, market check, code-chosen contract)
 
@@ -53,30 +53,30 @@ Why each pick was made:
 
 | Games | Count | Margin: stats | Margin: AI | Margin: market | Total: stats | Total: AI | Total: market |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| All tracked games | 99 | 10.4 | 10.8 | 10.3 | 16.2 | 15.4 | 15.5 |
-| Games with an AI forecast | 79 | 10.8 | 10.8 | 10.7 | 15.5 | 15.4 | 14.8 |
+| All tracked games | 100 | 10.3 | 10.7 | 10.3 | 16.2 | 15.4 | 15.6 |
+| Games with an AI forecast | 80 | 10.8 | 10.7 | 10.7 | 15.5 | 15.4 | 14.9 |
 |   of which random control games | 8 | 10.6 | 11.4 | 10.9 | 15.9 | 16.8 | 14.6 |
 
 Games get an AI forecast because the stats and the market disagreed, so that group is not a random sample. The control row is.
 
-**Probability accuracy on all tracked contracts**: 677 contracts from 99 games (Brier score, lower is better, 0.25 is a coin flip). Several contracts come from the same game, so treat the game count as the sample size.
+**Probability accuracy on all tracked contracts**: 684 contracts from 100 games (Brier score, lower is better, 0.25 is a coin flip). Several contracts come from the same game, so treat the game count as the sample size.
 
 | Forecast | Brier score | Contracts |
 | --- | --- | --- |
-| Kalshi closing price | 0.2456 | 677 |
-| Sportsbook line | 0.2438 | 677 |
-| Stats forecast alone | 0.2523 | 677 |
-| Blind AI forecast | 0.2529 | 545 |
+| Kalshi closing price | 0.2462 | 684 |
+| Sportsbook line | 0.2443 | 684 |
+| Stats forecast alone | 0.2519 | 684 |
+| Blind AI forecast | 0.2525 | 552 |
 | Bet probability (AI after market check) | 0.2458 | 343 |
 
-**Probability accuracy on contracts in games with an AI forecast**: 545 contracts from 79 games (Brier score, lower is better, 0.25 is a coin flip). Several contracts come from the same game, so treat the game count as the sample size.
+**Probability accuracy on contracts in games with an AI forecast**: 552 contracts from 80 games (Brier score, lower is better, 0.25 is a coin flip). Several contracts come from the same game, so treat the game count as the sample size.
 
 | Forecast | Brier score | Contracts |
 | --- | --- | --- |
-| Kalshi closing price | 0.2465 | 545 |
-| Sportsbook line | 0.2443 | 545 |
-| Stats forecast alone | 0.2549 | 545 |
-| Blind AI forecast | 0.2529 | 545 |
+| Kalshi closing price | 0.2473 | 552 |
+| Sportsbook line | 0.2449 | 552 |
+| Stats forecast alone | 0.2543 | 552 |
+| Blind AI forecast | 0.2525 | 552 |
 | Bet probability (AI after market check) | 0.2458 | 343 |
 
 **v1 picks** (earlier rules, kept for the record and not part of the v2 result). The first college picks on Nov 13 were placed minutes before two rule fixes, which is why some games hold two positions and one pick is under the old 6 point minimum.
