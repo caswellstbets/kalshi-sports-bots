@@ -1,11 +1,11 @@
 # New bots scorecard
 
-Updated Sat Nov 28 8:24 PM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
+Updated Sat Nov 28 9:25 PM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
 
 | Bot | Picks | Open | Won | Lost | Profit | Units | Return on settled stake | Avg closing-price edge |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Consensus | 37 | 5 | 10 | 22 | -$50.24 | -5.02 | -34.8% | -0.4c |
-| Full Scout | 12 | 2 | 2 | 8 | -$13.69 | -1.37 | -57.8% | -0.7c |
+| Consensus | 37 | 4 | 11 | 22 | -$45.02 | -4.50 | -30.2% | -0.5c |
+| Full Scout | 12 | 1 | 3 | 8 | -$7.50 | -0.75 | -26.3% | -0.7c |
 | Situational | 11 | 0 | 2 | 9 | -$15.97 | -1.60 | -64.0% | -0.8c |
 | Line Movement | 22 | 1 | 8 | 13 | +$9.96 | +1.00 | +7.8% | -0.9c |
 
@@ -18,7 +18,7 @@ Profit over a few dozen picks is mostly luck. The fairer early test is the closi
 | **MID** | Baylor at Houston | Sat 8:30 PM | College football | Under 54.5 | 45c | 0.47u | +5.6 | open |  |
 | **MID** | Incarnate Word at Montana | Sat 7:00 PM | College football | Incarnate Word to win | 30c | 0.47u | +5.5 | open |  |
 | **MID** | Indiana at Chicago | Sat 7:00 PM | NBA | Chicago -3.5 | 46c | 0.48u | +3.4 | open |  |
-| **MID** | Oklahoma City at Milwaukee | Sat 7:00 PM | NBA | Milwaukee +11.5 | 46c | 0.48u | +4.1 | open |  |
+| **MID** | Oklahoma City at Milwaukee | Sat 7:00 PM | NBA | Milwaukee +11.5 | 46c | 0.48u | +4.1 | won | +$5.22 |
 | **MID** | Purdue at Indiana | Sat 6:00 PM | College football | Purdue +21.5 | 45c | 0.47u | +3.9 | open |  |
 | **MID** | Orlando at Washington | Sat 4:00 PM | NBA | Over 219.5 | 48c | 0.50u | +3.5 | lost | -$4.98 |
 | **MID** | Long Island University at Northern Arizona | Sat 3:00 PM | College football | Long Island University +24.5 | 50c | 0.47u | +4.1 | lost | -$4.66 |
@@ -91,7 +91,7 @@ Why each pick was made:
 | Confidence | Game | Start (CT) | Sport | Pick | Price | Size | Edge | Result | Profit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **MID** | Indiana at Chicago | Sat 7:00 PM | NBA | Chicago -1.5 | 47c | 0.49u | +4.2 | open |  |
-| **MID** | Oklahoma City at Milwaukee | Sat 7:00 PM | NBA | Over 226.5 | 42c | 0.48u | +3.1 | open |  |
+| **MID** | Oklahoma City at Milwaukee | Sat 7:00 PM | NBA | Over 226.5 | 42c | 0.48u | +3.1 | won | +$6.19 |
 | **LOW** | Dayton at Tennessee Tech | Sat 1:00 PM | College football | Over 51.5 | 51c | 0.21u | +1.7 | lost | -$2.11 |
 | **LOW** | Notre Dame at Syracuse | Sat 11:00 AM | College football | Syracuse +24.5 | 48c | 0.25u | +1.2 | lost | -$2.49 |
 | **LOW** | Golden State at Portland | Fri 8:30 PM | NBA | Over 217.5 | 48c | 0.25u | +1.8 | lost | -$2.49 |
