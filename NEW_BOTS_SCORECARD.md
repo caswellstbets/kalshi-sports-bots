@@ -1,13 +1,13 @@
 # New bots scorecard
 
-Updated Sun Nov 29 9:30 AM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
+Updated Sun Nov 29 10:26 AM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
 
 | Bot | Picks | Open | Won | Lost | Profit | Units | Return on settled stake | Avg closing-price edge |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Consensus | 40 | 3 | 11 | 26 | -$63.89 | -6.39 | -38.1% | -0.8c |
 | Full Scout | 13 | 1 | 3 | 9 | -$12.38 | -1.24 | -37.1% | -1.0c |
 | Situational | 12 | 1 | 2 | 9 | -$15.97 | -1.60 | -64.0% | -0.8c |
-| Line Movement | 24 | 2 | 8 | 14 | +$5.18 | +0.52 | +3.9% | -1.4c |
+| Line Movement | 26 | 4 | 8 | 14 | +$5.18 | +0.52 | +3.9% | -1.4c |
 
 Profit over a few dozen picks is mostly luck. The fairer early test is the closing-price edge: whether Kalshi's price moved toward each pick before the game started.
 
@@ -161,6 +161,8 @@ Why each pick was made:
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **MID** | Minnesota at Sacramento | Sun 8:00 PM | NBA | Sacramento +8.5 | 50c | 0.47u | +5.2 | open |  |
 | **MID** | LA Clippers at Golden State | Sun 7:30 PM | NBA | LA Clippers +2.5 | 47c | 0.49u | +4.0 | open |  |
+| **MID** | Seattle at San Francisco | Sun 3:25 PM | NFL | Seattle -2.5 | 47c | 0.49u | +5.4 | open |  |
+| **MID** | New England at Los Angeles Chargers | Sun 3:05 PM | NFL | New England -3.5 | 47c | 0.49u | +4.0 | open |  |
 | **MID** | Indiana at Chicago | Sat 7:00 PM | NBA | Chicago -3.5 | 46c | 0.48u | +4.9 | lost | -$4.78 |
 | **LOW** | UConn at Wyoming | Sat 11:00 AM | College football | Wyoming +2.5 | 44c | 0.23u | +1.1 | lost | -$2.29 |
 | **MID** | Golden State at Portland | Fri 8:30 PM | NBA | Portland -10.5 | 47c | 0.49u | +4.9 | won | +$5.12 |
@@ -188,6 +190,8 @@ Why each pick was made:
 
 - **MID: Minnesota at Sacramento, Sacramento +8.5.** Kalshi moved 5.3 pts toward Sacramento since opening, backed by known news. Mid: edge of 5.2 pts (3 to 6), fixed half unit.
 - **MID: LA Clippers at Golden State, LA Clippers +2.5.** Kalshi moved 4.6 pts toward LA Clippers since opening, backed by known news. Mid: edge of 4.0 pts (3 to 6), fixed half unit.
+- **MID: Seattle at San Francisco, Seattle -2.5.** Kalshi moved 5.0 pts toward Seattle since opening, backed by known news. Mid: edge of 5.4 pts (3 to 6), fixed half unit.
+- **MID: New England at Los Angeles Chargers, New England -3.5.** Kalshi moved 4.1 pts toward New England since opening, backed by known news. Mid: edge of 4.0 pts (3 to 6), fixed half unit.
 - **MID: Indiana at Chicago, Chicago -3.5.** Kalshi moved 5.1 pts toward Chicago since opening, backed by stats. Mid: edge of 4.9 pts (3 to 6), fixed half unit.
 - **LOW: UConn at Wyoming, Wyoming +2.5.** Kalshi moved 3.8 pts toward UConn since opening with no stats, news or read behind it; fading part of it. Low: daily fill-in, edge of 1.1 pts (1 to 3), quarter unit.
 - **MID: Golden State at Portland, Portland -10.5.** Kalshi moved 5.3 pts toward Portland since opening, backed by known news. Mid: edge of 4.9 pts (3 to 6), fixed half unit.
