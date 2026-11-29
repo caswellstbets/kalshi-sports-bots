@@ -1,12 +1,12 @@
 # New bots scorecard
 
-Updated Sun Nov 29 12:26 PM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
+Updated Sun Nov 29 1:26 PM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
 
 | Bot | Picks | Open | Won | Lost | Profit | Units | Return on settled stake | Avg closing-price edge |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Consensus | 40 | 3 | 11 | 26 | -$63.89 | -6.39 | -38.1% | -0.8c |
 | Full Scout | 13 | 1 | 3 | 9 | -$12.38 | -1.24 | -37.1% | -1.0c |
-| Situational | 12 | 1 | 2 | 9 | -$15.97 | -1.60 | -64.0% | -0.8c |
+| Situational | 13 | 2 | 2 | 9 | -$15.97 | -1.60 | -64.0% | -0.8c |
 | Line Movement | 26 | 4 | 8 | 14 | +$5.18 | +0.52 | +3.9% | -1.4c |
 
 Profit over a few dozen picks is mostly luck. The fairer early test is the closing-price edge: whether Kalshi's price moved toward each pick before the game started.
@@ -127,6 +127,7 @@ Why each pick was made:
 
 | Confidence | Game | Start (CT) | Sport | Pick | Price | Size | Edge | Result | Profit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **LOW** | Orlando at Detroit | Sun 5:00 PM | NBA | Detroit -5.5 | 48c | 0.25u | +1.8 | open |  |
 | **LOW** | Atlanta at Minnesota | Sun 12:00 PM | NFL | Atlanta +5.5 | 46c | 0.24u | +1.0 | open |  |
 | **LOW** | Notre Dame at Syracuse | Sat 11:00 AM | College football | Syracuse +24.5 | 48c | 0.25u | +1.8 | lost | -$2.49 |
 | **LOW** | Boston College at Miami | Sat 11:00 AM | College football | Boston College +23.5 | 47c | 0.24u | +1.7 | lost | -$2.44 |
@@ -142,6 +143,7 @@ Why each pick was made:
 
 Why each pick was made:
 
+- **LOW: Orlando at Detroit, Detroit -5.5.** spots: Orlando played last night. Low: daily fill-in, edge of 1.8 pts (1 to 3), quarter unit.
 - **LOW: Atlanta at Minnesota, Atlanta +5.5.** spots: Atlanta is coming off a bye. Low: daily fill-in, edge of 1.0 pts (1 to 3), quarter unit.
 - **LOW: Notre Dame at Syracuse, Syracuse +24.5.** spots: bowl_push:home. Low: daily fill-in, edge of 1.8 pts (1 to 3), quarter unit.
 - **LOW: Boston College at Miami, Boston College +23.5.** spots: bowl_push:away. Low: daily fill-in, edge of 1.7 pts (1 to 3), quarter unit.
