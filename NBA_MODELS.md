@@ -1,6 +1,6 @@
 # NBA model comparison
 
-Updated Sat Nov 28 9:38 PM CT. Paper trading only: no real orders, no real money. Every model trades the same Kalshi NBA markets with its own $1,000 paper bankroll (1 unit = $10), one position per game at most.
+Updated Sun Nov 29 9:39 AM CT. Paper trading only: no real orders, no real money. Every model trades the same Kalshi NBA markets with its own $1,000 paper bankroll (1 unit = $10), one position per game at most.
 
 Comparison window started Mon Nov 16 4:51 PM CT. The current bot's row counts only games from then on, so all four cover the same nights.
 
@@ -28,10 +28,10 @@ Each model's home-win probability on every game it looked at, picks and passes a
 
 | Model | Games | Model | Kalshi when the model decided | Difference | 95% range | Kalshi at the close | Difference vs close |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Current NBA bot (v2.3) | 69 | 0.2408 | n/a | n/a |  | 0.2430 | -0.0022 |
-| Rotation | 88 | 0.2367 | 0.2405 | -0.0039 | -0.0166 to +0.0090 | 0.2431 | -0.0065 |
-| Injury News | 15 | 0.2993 | 0.2772 | +0.0221 | -0.0024 to +0.0484 | 0.2773 | +0.0220 |
-| Scout | 88 | 0.2373 | 0.2404 | -0.0031 | -0.0111 to +0.0046 | 0.2431 | -0.0058 |
+| Current NBA bot (v2.3) | 72 | 0.2403 | n/a | n/a |  | 0.2476 | -0.0073 |
+| Rotation | 89 | 0.2347 | 0.2382 | -0.0035 | -0.0162 to +0.0090 | 0.2407 | -0.0061 |
+| Injury News | 16 | 0.2820 | 0.2621 | +0.0199 | -0.0032 to +0.0468 | 0.2619 | +0.0201 |
+| Scout | 89 | 0.2349 | 0.2381 | -0.0032 | -0.0108 to +0.0045 | 0.2407 | -0.0058 |
 
 The current bot only writes a forecast for the games it picks for a deep read, so its row covers fewer games.
 
