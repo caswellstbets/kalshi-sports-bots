@@ -1,10 +1,10 @@
 # New bots scorecard
 
-Updated Sat Nov 28 6:26 PM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
+Updated Sat Nov 28 7:25 PM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
 
 | Bot | Picks | Open | Won | Lost | Profit | Units | Return on settled stake | Avg closing-price edge |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Consensus | 37 | 6 | 10 | 21 | -$45.26 | -4.53 | -32.5% | -0.4c |
+| Consensus | 37 | 5 | 10 | 22 | -$50.24 | -5.02 | -34.8% | -0.4c |
 | Full Scout | 12 | 2 | 2 | 8 | -$13.69 | -1.37 | -57.8% | -0.7c |
 | Situational | 11 | 0 | 2 | 9 | -$15.97 | -1.60 | -64.0% | -0.8c |
 | Line Movement | 22 | 1 | 8 | 13 | +$9.96 | +1.00 | +7.8% | -0.9c |
@@ -20,7 +20,7 @@ Profit over a few dozen picks is mostly luck. The fairer early test is the closi
 | **MID** | Indiana at Chicago | Sat 7:00 PM | NBA | Chicago -3.5 | 46c | 0.48u | +3.4 | open |  |
 | **MID** | Oklahoma City at Milwaukee | Sat 7:00 PM | NBA | Milwaukee +11.5 | 46c | 0.48u | +4.1 | open |  |
 | **MID** | Purdue at Indiana | Sat 6:00 PM | College football | Purdue +21.5 | 45c | 0.47u | +3.9 | open |  |
-| **MID** | Orlando at Washington | Sat 4:00 PM | NBA | Over 219.5 | 48c | 0.50u | +3.5 | open |  |
+| **MID** | Orlando at Washington | Sat 4:00 PM | NBA | Over 219.5 | 48c | 0.50u | +3.5 | lost | -$4.98 |
 | **MID** | Long Island University at Northern Arizona | Sat 3:00 PM | College football | Long Island University +24.5 | 50c | 0.47u | +4.1 | lost | -$4.66 |
 | **HIGH** | USC at UCLA | Sat 2:30 PM | College football | UCLA +3.5 | 46c | 1.67u | +7.1 | lost | -$16.71 |
 | **MID** | SMU at Stanford | Sat 2:30 PM | College football | Stanford +6.5 | 46c | 0.48u | +3.1 | won | +$5.22 |
