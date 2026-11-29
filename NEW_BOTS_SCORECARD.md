@@ -1,13 +1,13 @@
 # New bots scorecard
 
-Updated Sat Nov 28 10:27 PM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
+Updated Sun Nov 29 9:30 AM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
 
 | Bot | Picks | Open | Won | Lost | Profit | Units | Return on settled stake | Avg closing-price edge |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Consensus | 38 | 3 | 11 | 24 | -$54.48 | -5.45 | -34.4% | -0.7c |
-| Full Scout | 12 | 0 | 3 | 9 | -$12.38 | -1.24 | -37.1% | -1.0c |
-| Situational | 11 | 0 | 2 | 9 | -$15.97 | -1.60 | -64.0% | -0.8c |
-| Line Movement | 22 | 0 | 8 | 14 | +$5.18 | +0.52 | +3.9% | -1.4c |
+| Consensus | 40 | 3 | 11 | 26 | -$63.89 | -6.39 | -38.1% | -0.8c |
+| Full Scout | 13 | 1 | 3 | 9 | -$12.38 | -1.24 | -37.1% | -1.0c |
+| Situational | 12 | 1 | 2 | 9 | -$15.97 | -1.60 | -64.0% | -0.8c |
+| Line Movement | 24 | 2 | 8 | 14 | +$5.18 | +0.52 | +3.9% | -1.4c |
 
 Profit over a few dozen picks is mostly luck. The fairer early test is the closing-price edge: whether Kalshi's price moved toward each pick before the game started.
 
@@ -16,8 +16,10 @@ Profit over a few dozen picks is mostly luck. The fairer early test is the closi
 | Confidence | Game | Start (CT) | Sport | Pick | Price | Size | Edge | Result | Profit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **MID** | New York Jets at Miami | Sun 12:00 PM | NFL | Miami +3.5 | 44c | 0.46u | +4.8 | open |  |
-| **MID** | Baylor at Houston | Sat 8:30 PM | College football | Under 54.5 | 45c | 0.47u | +5.6 | open |  |
-| **MID** | Incarnate Word at Montana | Sat 7:00 PM | College football | Incarnate Word to win | 30c | 0.47u | +5.5 | open |  |
+| **LOW** | Atlanta at Minnesota | Sun 12:00 PM | NFL | Atlanta +5.5 | 46c | 0.24u | +1.7 | open |  |
+| **LOW** | New Orleans at Cincinnati | Sun 12:00 PM | NFL | New Orleans +7.5 | 45c | 0.23u | +1.4 | open |  |
+| **MID** | Baylor at Houston | Sat 8:30 PM | College football | Under 54.5 | 45c | 0.47u | +5.6 | lost | -$4.68 |
+| **MID** | Incarnate Word at Montana | Sat 7:00 PM | College football | Incarnate Word to win | 30c | 0.47u | +5.5 | lost | -$4.73 |
 | **MID** | Indiana at Chicago | Sat 7:00 PM | NBA | Chicago -3.5 | 46c | 0.48u | +3.4 | lost | -$4.78 |
 | **MID** | Oklahoma City at Milwaukee | Sat 7:00 PM | NBA | Milwaukee +11.5 | 46c | 0.48u | +4.1 | won | +$5.22 |
 | **MID** | Purdue at Indiana | Sat 6:00 PM | College football | Purdue +21.5 | 45c | 0.47u | +3.9 | lost | -$4.68 |
@@ -57,6 +59,8 @@ Profit over a few dozen picks is mostly luck. The fairer early test is the closi
 Why each pick was made:
 
 - **MID: New York Jets at Miami, Miami +3.5.** 3 signals agree (stats, book, read), 1 against (move). Mid: edge of 4.8 pts (3 to 6), fixed half unit.
+- **LOW: Atlanta at Minnesota, Atlanta +5.5.** 4 signals agree (stats, book, spots, read). Low: daily fill-in, edge of 1.7 pts (1 to 3), quarter unit.
+- **LOW: New Orleans at Cincinnati, New Orleans +7.5.** 3 signals agree (stats, book, read). Low: daily fill-in, edge of 1.4 pts (1 to 3), quarter unit.
 - **MID: Baylor at Houston, Under 54.5.** total: 2 signals agree (stats, read). Mid: edge of 5.6 pts (3 to 6), fixed half unit.
 - **MID: Incarnate Word at Montana, Incarnate Word to win.** 3 signals agree (stats, book, read). Mid: edge of 5.5 pts (3 to 6), fixed half unit.
 - **MID: Indiana at Chicago, Chicago -3.5.** 4 signals agree (stats, move, spots, read). Mid: edge of 3.4 pts (3 to 6), fixed half unit.
@@ -84,13 +88,12 @@ Why each pick was made:
 - **MID: San Antonio at Sacramento, Under 226.5.** total: 2 signals agree (stats, read). Mid: edge of 3.4 pts (3 to 6), fixed half unit.
 - **MID: LA Clippers at Houston, Over 226.5.** total: 2 signals agree (stats, read). Mid: edge of 4.3 pts (3 to 6), fixed half unit.
 - **LOW: Cleveland at Chicago, Chicago +8.5.** 4 signals agree (stats, book, move, read), 1 against (spots). Low: daily fill-in, edge of 2.3 pts (1 to 3), quarter unit.
-- **MID: Oklahoma City at Indiana, Under 223.5.** total: 3 signals agree (stats, spots, read). Mid: edge of 5.5 pts (3 to 6), fixed half unit.
-- **MID: Memphis at Charlotte, Memphis -3.5.** 3 signals agree (stats, move, read). Mid: edge of 3.9 pts (3 to 6), fixed half unit.
 
 ## Full Scout
 
 | Confidence | Game | Start (CT) | Sport | Pick | Price | Size | Edge | Result | Profit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **LOW** | New York Jets at Miami | Sun 12:00 PM | NFL | Miami +5.5 | 48c | 0.25u | +2.7 | open |  |
 | **MID** | Indiana at Chicago | Sat 7:00 PM | NBA | Chicago -1.5 | 47c | 0.49u | +4.2 | lost | -$4.88 |
 | **MID** | Oklahoma City at Milwaukee | Sat 7:00 PM | NBA | Over 226.5 | 42c | 0.48u | +3.1 | won | +$6.19 |
 | **LOW** | Dayton at Tennessee Tech | Sat 1:00 PM | College football | Over 51.5 | 51c | 0.21u | +1.7 | lost | -$2.11 |
@@ -106,6 +109,7 @@ Why each pick was made:
 
 Why each pick was made:
 
+- **LOW: New York Jets at Miami, Miami +5.5.** Two bad teams; stats see this near even, Kalshi has the Jets by 6.6. Lean Miami a little.. Low: daily fill-in, edge of 2.7 pts (1 to 3), quarter unit.
 - **MID: Indiana at Chicago, Chicago -1.5.** Indiana on a back-to-back without Haliburton and McConnell explains the move toward Chicago. Near the price.. Mid: edge of 4.2 pts (3 to 6), fixed half unit.
 - **MID: Oklahoma City at Milwaukee, Over 226.5.** Milwaukee 2-18 on a back-to-back; Oklahoma City without Holmgren, Jalen Williams, Wallace. Slight lean Milwaukee vs 13.6.. Mid: edge of 3.2 pts (3 to 6), fixed half unit.
 - **LOW: Dayton at Tennessee Tech, Over 51.5.** FCS game; stats far from market but no information to back that. Near the price.. Low: daily fill-in, edge of 1.7 pts (1 to 3), quarter unit.
@@ -123,6 +127,7 @@ Why each pick was made:
 
 | Confidence | Game | Start (CT) | Sport | Pick | Price | Size | Edge | Result | Profit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **LOW** | Atlanta at Minnesota | Sun 12:00 PM | NFL | Atlanta +5.5 | 46c | 0.24u | +1.0 | open |  |
 | **LOW** | Notre Dame at Syracuse | Sat 11:00 AM | College football | Syracuse +24.5 | 48c | 0.25u | +1.8 | lost | -$2.49 |
 | **LOW** | Boston College at Miami | Sat 11:00 AM | College football | Boston College +23.5 | 47c | 0.24u | +1.7 | lost | -$2.44 |
 | **LOW** | Texas at Texas A&M | Fri 6:30 PM | College football | Texas A&M +10.5 | 49c | 0.20u | +1.9 | won | +$1.97 |
@@ -137,6 +142,7 @@ Why each pick was made:
 
 Why each pick was made:
 
+- **LOW: Atlanta at Minnesota, Atlanta +5.5.** spots: Atlanta is coming off a bye. Low: daily fill-in, edge of 1.0 pts (1 to 3), quarter unit.
 - **LOW: Notre Dame at Syracuse, Syracuse +24.5.** spots: bowl_push:home. Low: daily fill-in, edge of 1.8 pts (1 to 3), quarter unit.
 - **LOW: Boston College at Miami, Boston College +23.5.** spots: bowl_push:away. Low: daily fill-in, edge of 1.7 pts (1 to 3), quarter unit.
 - **LOW: Texas at Texas A&M, Texas A&M +10.5.** spots: rivalry_dog:home. Low: daily fill-in, edge of 1.9 pts (1 to 3), quarter unit.
@@ -153,6 +159,8 @@ Why each pick was made:
 
 | Confidence | Game | Start (CT) | Sport | Pick | Price | Size | Edge | Result | Profit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **MID** | Minnesota at Sacramento | Sun 8:00 PM | NBA | Sacramento +8.5 | 50c | 0.47u | +5.2 | open |  |
+| **MID** | LA Clippers at Golden State | Sun 7:30 PM | NBA | LA Clippers +2.5 | 47c | 0.49u | +4.0 | open |  |
 | **MID** | Indiana at Chicago | Sat 7:00 PM | NBA | Chicago -3.5 | 46c | 0.48u | +4.9 | lost | -$4.78 |
 | **LOW** | UConn at Wyoming | Sat 11:00 AM | College football | Wyoming +2.5 | 44c | 0.23u | +1.1 | lost | -$2.29 |
 | **MID** | Golden State at Portland | Fri 8:30 PM | NBA | Portland -10.5 | 47c | 0.49u | +4.9 | won | +$5.12 |
@@ -178,6 +186,8 @@ Why each pick was made:
 
 Why each pick was made:
 
+- **MID: Minnesota at Sacramento, Sacramento +8.5.** Kalshi moved 5.3 pts toward Sacramento since opening, backed by known news. Mid: edge of 5.2 pts (3 to 6), fixed half unit.
+- **MID: LA Clippers at Golden State, LA Clippers +2.5.** Kalshi moved 4.6 pts toward LA Clippers since opening, backed by known news. Mid: edge of 4.0 pts (3 to 6), fixed half unit.
 - **MID: Indiana at Chicago, Chicago -3.5.** Kalshi moved 5.1 pts toward Chicago since opening, backed by stats. Mid: edge of 4.9 pts (3 to 6), fixed half unit.
 - **LOW: UConn at Wyoming, Wyoming +2.5.** Kalshi moved 3.8 pts toward UConn since opening with no stats, news or read behind it; fading part of it. Low: daily fill-in, edge of 1.1 pts (1 to 3), quarter unit.
 - **MID: Golden State at Portland, Portland -10.5.** Kalshi moved 5.3 pts toward Portland since opening, backed by known news. Mid: edge of 4.9 pts (3 to 6), fixed half unit.
