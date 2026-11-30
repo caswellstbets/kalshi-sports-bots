@@ -1,13 +1,13 @@
 # New bots scorecard
 
-Updated Sun Nov 29 10:27 PM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
+Updated Mon Nov 30 3:23 PM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
 
 | Bot | Picks | Open | Won | Lost | Profit | Units | Return on settled stake | Avg closing-price edge |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Consensus | 41 | 1 | 11 | 29 | -$73.20 | -7.32 | -41.3% | -0.8c |
+| Consensus | 41 | 0 | 11 | 30 | -$77.88 | -7.79 | -42.8% | -0.8c |
 | Full Scout | 14 | 0 | 4 | 10 | -$12.11 | -1.21 | -31.8% | -1.1c |
 | Situational | 13 | 0 | 2 | 11 | -$20.85 | -2.08 | -69.8% | -1.0c |
-| Line Movement | 28 | 1 | 11 | 16 | +$10.88 | +1.09 | +7.0% | -1.2c |
+| Line Movement | 28 | 0 | 11 | 17 | +$6.22 | +0.62 | +3.9% | -1.4c |
 
 Profit over a few dozen picks is mostly luck. The fairer early test is the closing-price edge: whether Kalshi's price moved toward each pick before the game started.
 
@@ -15,7 +15,7 @@ Profit over a few dozen picks is mostly luck. The fairer early test is the closi
 
 | Confidence | Game | Start (CT) | Sport | Pick | Price | Size | Edge | Result | Profit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **MID** | Minnesota at Sacramento | Sun 8:00 PM | NBA | Over 220.5 | 45c | 0.47u | +4.1 | open |  |
+| **MID** | Minnesota at Sacramento | Sun 8:00 PM | NBA | Over 220.5 | 45c | 0.47u | +4.1 | lost | -$4.68 |
 | **MID** | New York Jets at Miami | Sun 12:00 PM | NFL | Miami +3.5 | 44c | 0.46u | +4.8 | lost | -$4.58 |
 | **LOW** | Atlanta at Minnesota | Sun 12:00 PM | NFL | Atlanta +5.5 | 46c | 0.24u | +1.7 | lost | -$2.39 |
 | **LOW** | New Orleans at Cincinnati | Sun 12:00 PM | NFL | New Orleans +7.5 | 45c | 0.23u | +1.4 | lost | -$2.34 |
@@ -164,7 +164,7 @@ Why each pick was made:
 
 | Confidence | Game | Start (CT) | Sport | Pick | Price | Size | Edge | Result | Profit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **MID** | Minnesota at Sacramento | Sun 8:00 PM | NBA | Sacramento +8.5 | 50c | 0.47u | +5.2 | open |  |
+| **MID** | Minnesota at Sacramento | Sun 8:00 PM | NBA | Sacramento +8.5 | 50c | 0.47u | +5.2 | lost | -$4.66 |
 | **MID** | LA Clippers at Golden State | Sun 7:30 PM | NBA | LA Clippers +2.5 | 47c | 0.49u | +4.0 | won | +$5.12 |
 | **MID** | New Orleans at Portland | Sun 5:00 PM | NBA | Portland -13.5 | 46c | 0.48u | +3.4 | lost | -$4.78 |
 | **MID** | Orlando at Detroit | Sun 5:00 PM | NBA | Orlando +2.5 | 47c | 0.49u | +3.6 | won | +$5.12 |

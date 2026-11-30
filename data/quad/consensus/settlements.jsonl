@@ -38,3 +38,4 @@
 {"close_price":0.4,"clv":-0.04,"outcome":"lost","payout":0.0,"pnl":-4.58,"trade_id":"5b751423ec8a","ts":"2026-11-29T22:26:14Z"}
 {"close_price":0.455,"clv":-0.005,"outcome":"lost","payout":0.0,"pnl":-2.39,"trade_id":"559670b23cb7","ts":"2026-11-29T22:26:14Z"}
 {"close_price":0.455,"clv":0.005,"outcome":"lost","payout":0.0,"pnl":-2.34,"trade_id":"f0a542d22ae9","ts":"2026-11-29T22:26:14Z"}
+{"close_price":null,"clv":null,"outcome":"lost","payout":0.0,"pnl":-4.68,"trade_id":"668e86a8fa89","ts":"2026-11-30T21:23:52Z"}
