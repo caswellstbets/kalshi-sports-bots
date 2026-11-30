@@ -1,8 +1,8 @@
 # Kalshi sports paper-trading scorecard
 
-Updated Sun Nov 29 10:09 PM CT. Paper trading only: no real orders are placed and no real money is at risk. Each bot starts with a $1,000 paper bankroll and 1 unit is $10.
+Updated Sun Nov 29 11:09 PM CT. Paper trading only: no real orders are placed and no real money is at risk. Each bot starts with a $1,000 paper bankroll and 1 unit is $10.
 
-Test started Fri Nov 13 11:19 PM CT. v2 rules started Sat Nov 14. Bot runs so far: 847 (each bot counts separately).
+Test started Fri Nov 13 11:19 PM CT. v2 rules started Sat Nov 14. Bot runs so far: 849 (each bot counts separately).
 
 **v2 picks**
 
@@ -53,19 +53,19 @@ Why each pick was made:
 
 | Games | Count | Margin: stats | Margin: AI | Margin: market | Total: stats | Total: AI | Total: market |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| All tracked games | 112 | 10.7 | 10.8 | 10.6 | 15.7 | 14.7 | 15.0 |
+| All tracked games | 113 | 10.7 | 10.8 | 10.6 | 15.7 | 14.7 | 14.9 |
 | Games with an AI forecast | 90 | 11.0 | 10.8 | 10.7 | 15.0 | 14.7 | 14.2 |
 |   of which random control games | 9 | 10.0 | 10.5 | 10.3 | 14.8 | 15.7 | 13.2 |
 
 Games get an AI forecast because the stats and the market disagreed, so that group is not a random sample. The control row is.
 
-**Probability accuracy on all tracked contracts**: 777 contracts from 112 games (Brier score, lower is better, 0.25 is a coin flip). Several contracts come from the same game, so treat the game count as the sample size.
+**Probability accuracy on all tracked contracts**: 784 contracts from 113 games (Brier score, lower is better, 0.25 is a coin flip). Several contracts come from the same game, so treat the game count as the sample size.
 
 | Forecast | Brier score | Contracts |
 | --- | --- | --- |
-| Kalshi closing price | 0.2475 | 777 |
-| Sportsbook line | 0.2457 | 777 |
-| Stats forecast alone | 0.2548 | 777 |
+| Kalshi closing price | 0.2471 | 784 |
+| Sportsbook line | 0.2454 | 784 |
+| Stats forecast alone | 0.2544 | 784 |
 | Blind AI forecast | 0.2523 | 627 |
 | Bet probability (AI after market check) | 0.2457 | 385 |
 
