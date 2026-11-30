@@ -1,13 +1,13 @@
 # New bots scorecard
 
-Updated Sun Nov 29 9:26 PM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
+Updated Sun Nov 29 10:27 PM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
 
 | Bot | Picks | Open | Won | Lost | Profit | Units | Return on settled stake | Avg closing-price edge |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Consensus | 41 | 1 | 11 | 29 | -$73.20 | -7.32 | -41.3% | -0.8c |
 | Full Scout | 14 | 0 | 4 | 10 | -$12.11 | -1.21 | -31.8% | -1.1c |
 | Situational | 13 | 0 | 2 | 11 | -$20.85 | -2.08 | -69.8% | -1.0c |
-| Line Movement | 28 | 2 | 10 | 16 | +$5.76 | +0.58 | +3.8% | -1.3c |
+| Line Movement | 28 | 1 | 11 | 16 | +$10.88 | +1.09 | +7.0% | -1.2c |
 
 Profit over a few dozen picks is mostly luck. The fairer early test is the closing-price edge: whether Kalshi's price moved toward each pick before the game started.
 
@@ -165,7 +165,7 @@ Why each pick was made:
 | Confidence | Game | Start (CT) | Sport | Pick | Price | Size | Edge | Result | Profit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **MID** | Minnesota at Sacramento | Sun 8:00 PM | NBA | Sacramento +8.5 | 50c | 0.47u | +5.2 | open |  |
-| **MID** | LA Clippers at Golden State | Sun 7:30 PM | NBA | LA Clippers +2.5 | 47c | 0.49u | +4.0 | open |  |
+| **MID** | LA Clippers at Golden State | Sun 7:30 PM | NBA | LA Clippers +2.5 | 47c | 0.49u | +4.0 | won | +$5.12 |
 | **MID** | New Orleans at Portland | Sun 5:00 PM | NBA | Portland -13.5 | 46c | 0.48u | +3.4 | lost | -$4.78 |
 | **MID** | Orlando at Detroit | Sun 5:00 PM | NBA | Orlando +2.5 | 47c | 0.49u | +3.6 | won | +$5.12 |
 | **MID** | Seattle at San Francisco | Sun 3:25 PM | NFL | Seattle -2.5 | 47c | 0.49u | +5.4 | lost | -$4.88 |
