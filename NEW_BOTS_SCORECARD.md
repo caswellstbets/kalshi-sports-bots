@@ -1,13 +1,13 @@
 # New bots scorecard
 
-Updated Sun Nov 29 7:26 PM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
+Updated Sun Nov 29 8:26 PM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
 
 | Bot | Picks | Open | Won | Lost | Profit | Units | Return on settled stake | Avg closing-price edge |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Consensus | 41 | 1 | 11 | 29 | -$73.20 | -7.32 | -41.3% | -0.8c |
-| Full Scout | 14 | 1 | 3 | 10 | -$14.87 | -1.49 | -41.5% | -1.1c |
-| Situational | 13 | 1 | 2 | 10 | -$18.36 | -1.84 | -67.1% | -0.8c |
-| Line Movement | 28 | 4 | 9 | 15 | +$5.42 | +0.54 | +3.8% | -1.3c |
+| Full Scout | 14 | 0 | 4 | 10 | -$12.11 | -1.21 | -31.8% | -1.1c |
+| Situational | 13 | 0 | 2 | 11 | -$20.85 | -2.08 | -69.8% | -1.0c |
+| Line Movement | 28 | 2 | 10 | 16 | +$5.76 | +0.58 | +3.8% | -1.3c |
 
 Profit over a few dozen picks is mostly luck. The fairer early test is the closing-price edge: whether Kalshi's price moved toward each pick before the game started.
 
@@ -94,7 +94,7 @@ Why each pick was made:
 
 | Confidence | Game | Start (CT) | Sport | Pick | Price | Size | Edge | Result | Profit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **LOW** | New Orleans at Portland | Sun 5:00 PM | NBA | New Orleans +10.5 | 43c | 0.22u | +2.7 | open |  |
+| **LOW** | New Orleans at Portland | Sun 5:00 PM | NBA | New Orleans +10.5 | 43c | 0.22u | +2.7 | won | +$2.76 |
 | **LOW** | New York Jets at Miami | Sun 12:00 PM | NFL | Miami +5.5 | 48c | 0.25u | +2.7 | lost | -$2.49 |
 | **MID** | Indiana at Chicago | Sat 7:00 PM | NBA | Chicago -1.5 | 47c | 0.49u | +4.2 | lost | -$4.88 |
 | **MID** | Oklahoma City at Milwaukee | Sat 7:00 PM | NBA | Over 226.5 | 42c | 0.48u | +3.1 | won | +$6.19 |
@@ -130,7 +130,7 @@ Why each pick was made:
 
 | Confidence | Game | Start (CT) | Sport | Pick | Price | Size | Edge | Result | Profit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **LOW** | Orlando at Detroit | Sun 5:00 PM | NBA | Detroit -5.5 | 48c | 0.25u | +1.8 | open |  |
+| **LOW** | Orlando at Detroit | Sun 5:00 PM | NBA | Detroit -5.5 | 48c | 0.25u | +1.8 | lost | -$2.49 |
 | **LOW** | Atlanta at Minnesota | Sun 12:00 PM | NFL | Atlanta +5.5 | 46c | 0.24u | +1.0 | lost | -$2.39 |
 | **LOW** | Notre Dame at Syracuse | Sat 11:00 AM | College football | Syracuse +24.5 | 48c | 0.25u | +1.8 | lost | -$2.49 |
 | **LOW** | Boston College at Miami | Sat 11:00 AM | College football | Boston College +23.5 | 47c | 0.24u | +1.7 | lost | -$2.44 |
@@ -166,8 +166,8 @@ Why each pick was made:
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **MID** | Minnesota at Sacramento | Sun 8:00 PM | NBA | Sacramento +8.5 | 50c | 0.47u | +5.2 | open |  |
 | **MID** | LA Clippers at Golden State | Sun 7:30 PM | NBA | LA Clippers +2.5 | 47c | 0.49u | +4.0 | open |  |
-| **MID** | New Orleans at Portland | Sun 5:00 PM | NBA | Portland -13.5 | 46c | 0.48u | +3.4 | open |  |
-| **MID** | Orlando at Detroit | Sun 5:00 PM | NBA | Orlando +2.5 | 47c | 0.49u | +3.6 | open |  |
+| **MID** | New Orleans at Portland | Sun 5:00 PM | NBA | Portland -13.5 | 46c | 0.48u | +3.4 | lost | -$4.78 |
+| **MID** | Orlando at Detroit | Sun 5:00 PM | NBA | Orlando +2.5 | 47c | 0.49u | +3.6 | won | +$5.12 |
 | **MID** | Seattle at San Francisco | Sun 3:25 PM | NFL | Seattle -2.5 | 47c | 0.49u | +5.4 | lost | -$4.88 |
 | **MID** | New England at Los Angeles Chargers | Sun 3:05 PM | NFL | New England -3.5 | 47c | 0.49u | +4.0 | won | +$5.12 |
 | **MID** | Indiana at Chicago | Sat 7:00 PM | NBA | Chicago -3.5 | 46c | 0.48u | +4.9 | lost | -$4.78 |
