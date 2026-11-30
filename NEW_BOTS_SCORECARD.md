@@ -1,13 +1,13 @@
 # New bots scorecard
 
-Updated Sun Nov 29 6:35 PM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
+Updated Sun Nov 29 7:26 PM CT. Paper trading only. Each bot has a $1,000 paper bankroll; 1 unit = $10. How each bot works: [NEW_BOTS.md](NEW_BOTS.md).
 
 | Bot | Picks | Open | Won | Lost | Profit | Units | Return on settled stake | Avg closing-price edge |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Consensus | 40 | 0 | 11 | 29 | -$73.20 | -7.32 | -41.3% | -0.8c |
+| Consensus | 41 | 1 | 11 | 29 | -$73.20 | -7.32 | -41.3% | -0.8c |
 | Full Scout | 14 | 1 | 3 | 10 | -$14.87 | -1.49 | -41.5% | -1.1c |
 | Situational | 13 | 1 | 2 | 10 | -$18.36 | -1.84 | -67.1% | -0.8c |
-| Line Movement | 28 | 5 | 9 | 14 | +$10.30 | +1.03 | +7.5% | -1.3c |
+| Line Movement | 28 | 4 | 9 | 15 | +$5.42 | +0.54 | +3.8% | -1.3c |
 
 Profit over a few dozen picks is mostly luck. The fairer early test is the closing-price edge: whether Kalshi's price moved toward each pick before the game started.
 
@@ -15,6 +15,7 @@ Profit over a few dozen picks is mostly luck. The fairer early test is the closi
 
 | Confidence | Game | Start (CT) | Sport | Pick | Price | Size | Edge | Result | Profit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **MID** | Minnesota at Sacramento | Sun 8:00 PM | NBA | Over 220.5 | 45c | 0.47u | +4.1 | open |  |
 | **MID** | New York Jets at Miami | Sun 12:00 PM | NFL | Miami +3.5 | 44c | 0.46u | +4.8 | lost | -$4.58 |
 | **LOW** | Atlanta at Minnesota | Sun 12:00 PM | NFL | Atlanta +5.5 | 46c | 0.24u | +1.7 | lost | -$2.39 |
 | **LOW** | New Orleans at Cincinnati | Sun 12:00 PM | NFL | New Orleans +7.5 | 45c | 0.23u | +1.4 | lost | -$2.34 |
@@ -58,6 +59,7 @@ Profit over a few dozen picks is mostly luck. The fairer early test is the closi
 
 Why each pick was made:
 
+- **MID: Minnesota at Sacramento, Over 220.5.** total: 2 signals agree (stats, read). Mid: edge of 4.1 pts (3 to 6), fixed half unit.
 - **MID: New York Jets at Miami, Miami +3.5.** 3 signals agree (stats, book, read), 1 against (move). Mid: edge of 4.8 pts (3 to 6), fixed half unit.
 - **LOW: Atlanta at Minnesota, Atlanta +5.5.** 4 signals agree (stats, book, spots, read). Low: daily fill-in, edge of 1.7 pts (1 to 3), quarter unit.
 - **LOW: New Orleans at Cincinnati, New Orleans +7.5.** 3 signals agree (stats, book, read). Low: daily fill-in, edge of 1.4 pts (1 to 3), quarter unit.
@@ -87,7 +89,6 @@ Why each pick was made:
 - **MID: Detroit at Orlando, Over 214.5.** total: 2 signals agree (stats, read). Mid: edge of 7.2 pts (3 to 6), fixed half unit.
 - **MID: San Antonio at Sacramento, Under 226.5.** total: 2 signals agree (stats, read). Mid: edge of 3.4 pts (3 to 6), fixed half unit.
 - **MID: LA Clippers at Houston, Over 226.5.** total: 2 signals agree (stats, read). Mid: edge of 4.3 pts (3 to 6), fixed half unit.
-- **LOW: Cleveland at Chicago, Chicago +8.5.** 4 signals agree (stats, book, move, read), 1 against (spots). Low: daily fill-in, edge of 2.3 pts (1 to 3), quarter unit.
 
 ## Full Scout
 
@@ -167,7 +168,7 @@ Why each pick was made:
 | **MID** | LA Clippers at Golden State | Sun 7:30 PM | NBA | LA Clippers +2.5 | 47c | 0.49u | +4.0 | open |  |
 | **MID** | New Orleans at Portland | Sun 5:00 PM | NBA | Portland -13.5 | 46c | 0.48u | +3.4 | open |  |
 | **MID** | Orlando at Detroit | Sun 5:00 PM | NBA | Orlando +2.5 | 47c | 0.49u | +3.6 | open |  |
-| **MID** | Seattle at San Francisco | Sun 3:25 PM | NFL | Seattle -2.5 | 47c | 0.49u | +5.4 | open |  |
+| **MID** | Seattle at San Francisco | Sun 3:25 PM | NFL | Seattle -2.5 | 47c | 0.49u | +5.4 | lost | -$4.88 |
 | **MID** | New England at Los Angeles Chargers | Sun 3:05 PM | NFL | New England -3.5 | 47c | 0.49u | +4.0 | won | +$5.12 |
 | **MID** | Indiana at Chicago | Sat 7:00 PM | NBA | Chicago -3.5 | 46c | 0.48u | +4.9 | lost | -$4.78 |
 | **LOW** | UConn at Wyoming | Sat 11:00 AM | College football | Wyoming +2.5 | 44c | 0.23u | +1.1 | lost | -$2.29 |
